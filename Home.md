@@ -1,1 +1,1 @@
-Welcome to the electronics wiki!
+A collection of hobby projects.
