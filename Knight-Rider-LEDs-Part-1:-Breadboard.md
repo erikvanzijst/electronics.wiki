@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/wiki/erikvanzijst/electronics/img/knightrider-1.jpg)
+
 Knight Rider style sweeping LED using:
 
 * Custom astable multivibrator as clock
